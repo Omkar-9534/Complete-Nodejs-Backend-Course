@@ -18,15 +18,15 @@ I am learning concepts step by step and implementing them through hands-on codin
 
 ## 📚 Course Progress
 
-| Section    | Topics                     | Status         |
-| ---------- | -------------------------- | -------------- |
-| Section 01 | Introduction               | ✅ Completed   |
-| Section 02 | Course topics              | ✅ Completed   |
-| Section 03 | Node.js Fundamentals       | ✅ Completed   |
-| Section 04 | Node.js Modules & Concepts | 🚧 In Progress |
-| Section 05 | Upcoming                   | ⏳ Pending     |
-| ...        | ...                        | ...            |
-| Section 25 | Upcoming                   | ⏳ Pending     |
+| Section    | Topics                              | Status         |
+| ---------- | ----------------------------------- | -------------- |
+| Section 01 | Introduction to BAckend And Node.js | ✅ Completed   |
+| Section 02 | Basics of Terminal                  | ✅ Completed   |
+| Section 03 | Basics of OS                        | ✅ Completed   |
+| Section 04 | Fundamentals of Node.js             | 🚧 In Progress |
+| Section 05 | Data Representation in Computing    | ⏳ Pending     |
+| ...        | ...                                 | ...            |
+| Section 25 | Upcoming                            | ⏳ Pending     |
 
 ## 📂 Repository Structure
 
