@@ -20,7 +20,7 @@ I am learning concepts step by step and implementing them through hands-on codin
 
 | Section    | Topics                              | Status         |
 | ---------- | ----------------------------------- | -------------- |
-| Section 01 | Introduction to BAckend And Node.js | ✅ Completed   |
+| Section 01 | Introduction to Backend And Node.js | ✅ Completed   |
 | Section 02 | Basics of Terminal                  | ✅ Completed   |
 | Section 03 | Basics of OS                        | ✅ Completed   |
 | Section 04 | Fundamentals of Node.js             | 🚧 In Progress |
