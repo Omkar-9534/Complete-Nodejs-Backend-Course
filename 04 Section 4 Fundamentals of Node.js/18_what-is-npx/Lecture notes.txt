@@ -1,0 +1,30 @@
+which npx comand shows the where it install the path and after we open this folder as admin permision in vs code
+we can modify the npx file wihc is bash code also we can write our code like echo "this is my line of code in npx file" and after run npx vite or single npx this will give the output as this is my line of code
+also that file shoew the it will run C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js file son when we open npm-cli.js file  in node_modules folder we see first npm folder and the another folders which includes the all npm npx code and output 
+we can modify this and save so we can get output as we modify so this is just for learning purpose also we can use below string as npm or npx
+"C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js" we can use then string as npm
+"C:\Program Files\nodejs\node_modules\npm\bin\npx-cli.js" we can use this string as npx
+also we can create alieas of this as we want to replace npm or npx in .bashrc file
+also we can change  C:\Program Files\nodejs\node_modules\vite\dist\node\chunks\node.js
+}
+const maxNetworkInterfaceNameLength = 20;
+function printServerUrls(urls, optionsHost, info) {
+	const colorUrl = (url) => import_picocolors.default.cyan(url.replace(/:(\d+)\//, (_, port) => `:${import_picocolors.default.bold(port)}/`));
+	for (const url of urls.local) info(`  ${import_picocolors.default.green("➜")}  ${import_picocolors.default.bold("Desi")}:   ${colorUrl(url)}`);
+	const networkUrlMaxLength = Math.max(...urls.network.map((url) => url.length), 0);
+	urls.network.forEach((url, index) => {
+		const interfaceName = urls.networkInterfaceNames?.[index];
+
+output:-
+vite →  npx vite
+hi we are running npx
+running my npx-cli.js file
+
+  VITE v8.4.0  ready in 235 ms
+
+  ➜  Desi:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+
+also we modify any think for fun 
+the point of lectuer is what is npx the npx is the js file which runs the code  and in priviours lect we know how the npx works

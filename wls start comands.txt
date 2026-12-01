@@ -1,0 +1,7 @@
+4. Commands worth remembering
+Command	Purpose
+wsl --list --verbose	       -->      Check distributions and status
+wsl -d Ubuntu-24.04	       -->      Start Ubuntu
+wsl --shutdown	               -->      Stop all WSL distributions
+wsl --terminate Ubuntu-24.04   -->	Stop a specific distribution
+wsl	                       -->      Start your default distribution

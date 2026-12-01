@@ -1,0 +1,15 @@
+import { num, data } from "./math.js";
+import.meta.name = "Omkar";
+// console.log(import.meta);
+const { url, filename, dirname, name } = import.meta;
+// console.log(import.meta.url);
+// console.log(import.meta.filename);
+// console.log(import.meta.dirname);
+console.log(filename);
+console.log(dirname);
+console.log(url);
+console.log(data.filename);
+console.log(data.dirname);
+console.log(data.url);
+console.log(name);
+console.log(process.cwd());

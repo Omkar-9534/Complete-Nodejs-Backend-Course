@@ -1,0 +1,61 @@
+# Complete Node.js Backend Course
+
+This repository documents my journey of learning backend development with Node.js. It contains structured notes, lecture-wise code examples, practical exercises, and projects developed throughout the course.
+
+I am learning concepts step by step and implementing them through hands-on coding.
+
+## 🎯 Learning Objectives
+
+- Understand Node.js fundamentals and runtime internals
+- Learn Node.js modules and module systems
+- Work with built-in Node.js modules
+- Understand file system operations
+- Learn asynchronous programming
+- Work with npm and create packages
+- Build CLI tools
+- Learn backend development concepts
+- Build practical projects
+
+## 📚 Course Progress
+
+| Section    | Topics                     | Status         |
+| ---------- | -------------------------- | -------------- |
+| Section 01 | Introduction               | ✅ Completed   |
+| Section 02 | Course topics              | ✅ Completed   |
+| Section 03 | Node.js Fundamentals       | ✅ Completed   |
+| Section 04 | Node.js Modules & Concepts | 🚧 In Progress |
+| Section 05 | Upcoming                   | ⏳ Pending     |
+| ...        | ...                        | ...            |
+| Section 25 | Upcoming                   | ⏳ Pending     |
+
+## 📂 Repository Structure
+
+The repository is organized section-wise and lecture-wise.
+
+Each section contains notes, code examples, exercises, and projects wherever applicable.
+
+## 🛠️ Technologies
+
+- JavaScript
+- Node.js
+- npm
+- Git
+- GitHub
+
+## 🚀 Projects
+
+### WordPulse – Word Counter CLI
+
+A command-line utility built using Node.js that reads a file and counts words, with the ability to search for specific words.
+
+Published on npm: https://www.npmjs.com/package/wordpulse
+
+## 📈 My Goal
+
+To develop strong backend development skills, understand Node.js deeply, and become a job-ready Full Stack / MERN Developer.
+
+This repository is continuously updated as I progress through the course.
+
+---
+
+**Learning consistently, building practically, and improving every day.**

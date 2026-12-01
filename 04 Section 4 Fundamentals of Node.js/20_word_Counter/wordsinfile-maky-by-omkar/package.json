@@ -1,0 +1,22 @@
+{
+  "name": "wordpulse",
+  "version": "1.0.3",
+  "description": "A lightweight CLI tool to count words in files and search word frequencies",
+  "type": "module",
+  "main": "app.js",
+  "bin": {
+    "wordpulse": "./app.js"
+  },
+  "keywords": [
+    "word-counter",
+    "word-count",
+    "cli",
+    "nodejs",
+    "text-analysis"
+  ],
+  "author": "Omkar",
+  "license": "MIT",
+  "dependencies": {
+    "wordpulse": "^1.0.0"
+  }
+}
