@@ -1,0 +1,15 @@
+5:37:45 pm 
+ - Error reading file: ENOENT: no such file or directory, open 'D:\Anurag Web Dev\Complete-Nodejs-Backend-Course\04 Section 4 Fundamentals of Node.js\21_writing-to-a-file\Omkar.jpegddd'
+5:38:33 pm 
+ - Error reading file: ENOENT: no such file or directory, open 'D:\Anurag Web Dev\Complete-Nodejs-Backend-Course\04 Section 4 Fundamentals of Node.js\21_writing-to-a-file\Omkar.jpegddd'
+5:43:12 pm 
+ - Error reading file: ENOENT: no such file or directory, open 'D:\Anurag Web Dev\Complete-Nodejs-Backend-Course\04 Section 4 Fundamentals of Node.js\21_writing-to-a-file\Omkar.jpegddd' 
+ Error: ENOENT: no such file or directory, open 'D:\Anurag Web Dev\Complete-Nodejs-Backend-Course\04 Section 4 Fundamentals of Node.js\21_writing-to-a-file\Omkar.jpegddd'
+
+ 2/12/2026, 5:47:58 pm 
+ - Error reading file: ENOENT: no such file or directory, open 'D:\Anurag Web Dev\Complete-Nodejs-Backend-Course\04 Section 4 Fundamentals of Node.js\21_writing-to-a-file\Omkar.jpegddd' 
+ Error: ENOENT: no such file or directory, open 'D:\Anurag Web Dev\Complete-Nodejs-Backend-Course\04 Section 4 Fundamentals of Node.js\21_writing-to-a-file\Omkar.jpegddd'
+
+ 2/12/2026, 5:50:19 pm 
+ - Error reading file: ENOENT: no such file or directory, open 'D:\Anurag Web Dev\Complete-Nodejs-Backend-Course\04 Section 4 Fundamentals of Node.js\21_writing-to-a-file\Omkar.jpegddd' 
+ Error: ENOENT: no such file or directory, open 'D:\Anurag Web Dev\Complete-Nodejs-Backend-Course\04 Section 4 Fundamentals of Node.js\21_writing-to-a-file\Omkar.jpegddd'
