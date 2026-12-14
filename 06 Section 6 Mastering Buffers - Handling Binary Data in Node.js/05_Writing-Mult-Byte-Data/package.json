@@ -1,7 +1,0 @@
-{
-  "name": "writing-multi-byte-data",
-  "version": "1.0.0",
-  "private": true,
-  "type": "module",
-  "description": "Examples for writing and reading multi-byte values using DataView"
-}
