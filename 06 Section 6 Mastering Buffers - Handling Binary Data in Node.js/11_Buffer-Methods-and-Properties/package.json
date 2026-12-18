@@ -1,0 +1,10 @@
+{
+  "type": "module",
+  "scripts": {
+    "debug": "node --inspect-brk app.js",
+    "dev": "node --inspect-brk example.js"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12"
+  }
+}
