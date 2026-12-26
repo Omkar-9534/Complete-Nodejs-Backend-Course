@@ -10,10 +10,13 @@ I am learning concepts step by step and implementing them through hands-on codin
 - Learn Node.js modules and module systems
 - Work with built-in Node.js modules
 - Understand file system operations
-- Learn asynchronous programming
+- Learn asynchronous programming and I/O operations
 - Work with npm and create packages
 - Build CLI tools
-- Learn backend development concepts
+- Understand Event-Driven Architecture (EDA)
+- Learn Node.js EventEmitter and custom event emitters
+- Master binary data handling with Buffers
+- Understand backend development concepts
 - Build practical projects
 
 ## 📚 Course Progress
@@ -25,9 +28,9 @@ I am learning concepts step by step and implementing them through hands-on codin
 | Section 03 | Basics of OS                                          | ✅ Completed   |
 | Section 04 | Fundamentals of Node.js                               | ✅ Completed   |
 | Section 05 | Data Representation in Computing                      | ✅ Completed   |
-| Section 06 | Mastering Buffers: Handling Binary Data in Node.js    | 🚧 In Progress |
-| Section 07 | Event-Driven Architecture and EventEmitter in Node.js | ⏳ Pending     |
-| Section 08 | Node.js Streams: Handling Data Flow like a Pro        | ⏳ Pending     |
+| Section 06 | Mastering Buffers: Handling Binary Data in Node.js    | ✅ Completed   |
+| Section 07 | Event-Driven Architecture and EventEmitter in Node.js | ✅ Completed   |
+| Section 08 | Node.js Streams: Handling Data Flow like a Pro        | 🚧 In Progress |
 | Section 09 | Fundamentals of Computer Networking                   | ⏳ Pending     |
 | Section 10 | Networking with Core Node.js Modules                  | ⏳ Pending     |
 | ...        | ...                                                   | ...            |
