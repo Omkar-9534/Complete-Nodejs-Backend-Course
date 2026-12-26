@@ -2,8 +2,8 @@ import EventEmitter from "events";
 
 const emitter = new EventEmitter();
 
-// heair we can set maxlisteners
-emitter.setMaxListeners = 2;
+// Here we can set the maximum number of listeners
+emitter.setMaxListeners(2);
 
 emitter.on("abc", () => {
   console.log("abc event fired first");
@@ -13,7 +13,7 @@ emitter.on("abc", () => {
   console.log("abc event fired second");
 });
 
-// heari only warning is come code run
+// Here only a warning will appear, but the code will still run
 emitter.on("abc", () => {
   console.log("abc event fired third");
 });
@@ -30,9 +30,12 @@ emitter.once("y", () => {
 
 // emitter.emit("abc");
 
-// heari we call once y event it will only run 1 thime
+// Here we call the "y" event using once(), so it will execute only one time
 console.log(emitter._events);
+
 emitter.emit("y");
-console.log(emitter._events); // heari y will be deleted in output
-emitter.emit("y"); // it will ignor the this
-emitter.emit("y"); // it will ignor the this
+
+console.log(emitter._events); // Here the "y" listener will be removed
+
+emitter.emit("y"); // It will ignore this call because the listener has already been removed
+emitter.emit("y"); // It will ignore this call as well
